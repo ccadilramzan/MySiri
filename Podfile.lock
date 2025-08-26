@@ -1,0 +1,52 @@
+PODS:
+  - AKSideMenu (1.4.6)
+  - Alamofire (5.10.2)
+  - AudioStreaming (1.2.6)
+  - InstantSearchVoiceOverlay (1.2.0)
+  - lottie-ios (3.4.3)
+  - ObjectMapper (4.4.2)
+  - SDWebImage (5.21.1):
+    - SDWebImage/Core (= 5.21.1)
+  - SDWebImage/Core (5.21.1)
+  - SwiftMessages (10.0.1):
+    - SwiftMessages/App (= 10.0.1)
+  - SwiftMessages/App (10.0.1)
+  - SwiftyJSON (5.0.2)
+
+DEPENDENCIES:
+  - AKSideMenu
+  - Alamofire
+  - AudioStreaming
+  - InstantSearchVoiceOverlay
+  - lottie-ios (= 3.4.3)
+  - ObjectMapper
+  - SDWebImage (~> 5.0)
+  - SwiftMessages
+  - SwiftyJSON
+
+SPEC REPOS:
+  trunk:
+    - AKSideMenu
+    - Alamofire
+    - AudioStreaming
+    - InstantSearchVoiceOverlay
+    - lottie-ios
+    - ObjectMapper
+    - SDWebImage
+    - SwiftMessages
+    - SwiftyJSON
+
+SPEC CHECKSUMS:
+  AKSideMenu: 1f2b261a82b89f980624dda4b3385544fbf178e0
+  Alamofire: 7193b3b92c74a07f85569e1a6c4f4237291e7496
+  AudioStreaming: cfc8989b3573e4cedb937d0b18dfb096b53fff8f
+  InstantSearchVoiceOverlay: d9d5db7314ec8416dcf4ed49df2000e8ee0abe2b
+  lottie-ios: 9ae750cdc7820fecbd3c2f0cfc493038208fcdc4
+  ObjectMapper: e6e4d91ff7f2861df7aecc536c92d8363f4c9677
+  SDWebImage: f29024626962457f3470184232766516dee8dfea
+  SwiftMessages: 759b4a0bf5c3a116a0d7e8a34b098ba83c458625
+  SwiftyJSON: f5b1bf1cd8dd53cd25887ac0eabcfd92301c6a5a
+
+PODFILE CHECKSUM: ab419ce317e438a9c4ad239cd47d17b42ec92a39
+
+COCOAPODS: 1.16.2
