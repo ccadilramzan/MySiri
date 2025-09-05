@@ -29,29 +29,17 @@ class ViewController: UIViewController, VoiceOverlayDelegate {
     
     
     @IBAction func snoixBtnTapped() {
-//                // Create SwiftUI view
-//                let swiftUIView = SnoixViewController()
-//                // Wrap it in a hosting controller
-//                let hostingController = UIHostingController(rootView: swiftUIView)
-//        
-//                // Push to navigation controller
-//                //self.navigationController?.pushViewController(hostingController, animated: true)
-//                self.present(hostingController, animated: true, completion: nil)
-        
         // Create SwiftUI view
         let swiftUIView = SnoixViewController()
-        
         // Wrap it in a hosting controller
         let hostingController = UIHostingController(rootView: swiftUIView)
-        
         // Wrap the hosting controller inside UINavigationController
         let navController = UINavigationController(rootViewController: hostingController)
-        
         // Present navigation controller full screen
         navController.modalPresentationStyle = .fullScreen
         self.present(navController, animated: true, completion: nil)
-
     }
+    
     
     @IBAction func didTapBtn() {
         voiceOverlay.delegate = self
