@@ -32,6 +32,15 @@
                                     <action selector="didTapBtn" destination="BYZ-38-t0r" eventType="touchUpInside" id="oSy-xA-9l3"/>
                                 </connections>
                             </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vKS-Ar-Ugc">
+                                <rect key="frame" x="164" y="404" width="66" height="44"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Snoix"/>
+                                <connections>
+                                    <action selector="snoixBtnTapped" destination="BYZ-38-t0r" eventType="touchUpInside" id="u4m-3E-0pX"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -45,6 +54,7 @@
                     </view>
                     <connections>
                         <outlet property="myButton" destination="eGh-5h-89b" id="ixQ-Ro-Tvc"/>
+                        <outlet property="snoixBtn" destination="vKS-Ar-Ugc" id="3OO-Js-6CM"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>

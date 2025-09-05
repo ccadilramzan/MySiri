@@ -6,12 +6,14 @@
 //
 
 import UIKit
+import SwiftUI
 import InstantSearchVoiceOverlay
 
 class ViewController: UIViewController, VoiceOverlayDelegate {
     
     let voiceOverlay = VoiceOverlayController()
     @IBOutlet  var myButton: UIButton!
+    @IBOutlet  var snoixBtn: UIButton!
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -19,9 +21,37 @@ class ViewController: UIViewController, VoiceOverlayDelegate {
         myButton.backgroundColor = .systemOrange
         myButton.setTitleColor(.white, for: .normal)
         
+        snoixBtn.backgroundColor = .systemOrange
+        snoixBtn.setTitleColor(.white, for: .normal)
+    
         
     }
     
+    
+    @IBAction func snoixBtnTapped() {
+//                // Create SwiftUI view
+//                let swiftUIView = SnoixViewController()
+//                // Wrap it in a hosting controller
+//                let hostingController = UIHostingController(rootView: swiftUIView)
+//        
+//                // Push to navigation controller
+//                //self.navigationController?.pushViewController(hostingController, animated: true)
+//                self.present(hostingController, animated: true, completion: nil)
+        
+        // Create SwiftUI view
+        let swiftUIView = SnoixViewController()
+        
+        // Wrap it in a hosting controller
+        let hostingController = UIHostingController(rootView: swiftUIView)
+        
+        // Wrap the hosting controller inside UINavigationController
+        let navController = UINavigationController(rootViewController: hostingController)
+        
+        // Present navigation controller full screen
+        navController.modalPresentationStyle = .fullScreen
+        self.present(navController, animated: true, completion: nil)
+
+    }
     
     @IBAction func didTapBtn() {
         voiceOverlay.delegate = self
@@ -46,4 +76,3 @@ class ViewController: UIViewController, VoiceOverlayDelegate {
     }
     
 }
-
